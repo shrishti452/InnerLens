@@ -36,7 +36,7 @@ for pid in PARTICIPANTS:
     features = {
         "Participant_ID": pid,
         "Valid_Frames": len(df),
-        "Detection_Rate": len(df) / len(pd.read_csv(file_path, sep=r"\s+")),
+        "Detection_Rate": len(df) / len(pd.read_csv(file_path)),
         "Mean_Face_X": df[x_cols].mean().mean(),
         "Mean_Face_Y": df[y_cols].mean().mean(),
         "Face_X_Std": df[x_cols].std().mean(),
