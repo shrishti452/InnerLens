@@ -1,7 +1,8 @@
+
 import pandas as pd
 
 facial = pd.read_csv(
-    "datasets/processed/daic_facial_participant_features.csv"
+    "datasets/processed/daic_facial_participant_features_v2.csv"
 )
 
 labels = pd.read_csv(
@@ -20,11 +21,11 @@ dataset = facial.merge(
 )
 
 dataset.to_csv(
-    "datasets/processed/daic_facial_participant_dataset.csv",
+    "datasets/processed/daic_facial_participant_dataset_v2.csv",
     index=False
 )
 
-print("Facial dataset created!")
+print("Facial V2 dataset created!")
 print("Shape:", dataset.shape)
 print(dataset[["Participant_ID", "PHQ8_Binary", "PHQ8_Score"]])
 print("Missing values:", dataset.isnull().sum().sum())

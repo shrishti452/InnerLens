@@ -20,13 +20,16 @@ env/
 datasets/*
 !datasets/.gitkeep
 
-# Model files
+# Large model files
 *.h5
 *.keras
 *.pt
 *.pth
 *.pkl
-*.joblib
+
+# Keep trained InnerLens models
+!models/
+!models/**/*.joblib
 
 # IDE
 .vscode/

@@ -1,6 +1,7 @@
 
 Flask
 Flask-Cors
+Werkzeug
 numpy==2.2.6
 pandas==2.3.3
 librosa==0.11.0
@@ -8,3 +9,5 @@ scikit-learn==1.7.2
 scipy==1.15.3
 soundfile==0.14.0
 joblib==1.6.0
+requests
+itsdangerous
